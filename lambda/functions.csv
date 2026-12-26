@@ -1,0 +1,9 @@
+function_name,zip,handler,role,timeout_s,memory_mb,environment
+tamizhlearn-get-questions,get_questions.zip,get_questions.handler,tamizhlearn-role-read,10,256,TABLE_NAME=tamizhlearn
+tamizhlearn-submit-quiz,submit_quiz.zip,submit_quiz.handler,tamizhlearn-role-submit,10,256,TABLE_NAME=tamizhlearn;QUEUE_URL=<score queue URL>
+tamizhlearn-score-worker,score_worker.zip,score_worker.handler,tamizhlearn-role-worker,10,256,TABLE_NAME=tamizhlearn
+tamizhlearn-get-progress,get_progress.zip,get_progress.handler,tamizhlearn-role-read,10,256,TABLE_NAME=tamizhlearn
+tamizhlearn-leaderboard,leaderboard.zip,leaderboard.handler,tamizhlearn-role-read,10,256,TABLE_NAME=tamizhlearn
+tamizhlearn-get-daily,get_daily.zip,get_daily.handler,tamizhlearn-role-read,10,256,TABLE_NAME=tamizhlearn
+tamizhlearn-daily-question,daily_question.zip,daily_question.handler,tamizhlearn-role-daily,10,256,TABLE_NAME=tamizhlearn
+tamizhlearn-weekly-email,weekly_email.zip,weekly_email.handler,tamizhlearn-role-weekly,60,256,TABLE_NAME=tamizhlearn;FROM_EMAIL=<verified sender>
