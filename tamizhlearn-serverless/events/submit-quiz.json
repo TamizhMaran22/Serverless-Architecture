@@ -1,2 +1,0 @@
-{"requestContext": {"authorizer": {"jwt": {"claims": {"sub": "test-user", "email": "test@example.com"}}}},
- "body": "{\"topic\": \"aws\", \"answers\": {\"001\": \"B\", \"002\": \"B\"}}"}
